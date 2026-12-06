@@ -12,7 +12,7 @@
 Software Engineer with **2 years** of experience building production-grade web and mobile applications.
 
 📍 Noida, India  
-💼 Open to Full Stack Engineer roles  
+💼 Open to Full Stack Engineer / MERN Stack Developer roles  
 🌐 Open to open source contributions
 
 ---
